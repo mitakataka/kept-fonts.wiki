@@ -12,7 +12,7 @@ You can think of "KePT" as a recursive acronym for "KePT is an Extended Public T
   * **2011-05-24**  _I wish you Happy 24 May - the Day of Slavonic Script - releasing version 1.1 of KePT fonts!_
   * **2011-05-09**  _KePT fonts version 1.0 released._
 
-In KePT fonts there are folowing enhancements:
+![](https://raw.githubusercontent.com/mitakataka/kept-fonts/master/KePTfonts.png)In KePT fonts there are folowing enhancements:
 
   * Added Small and Capital Cyrillic I and IE with Grave (used in Bulgarian and Macedonian) (v1.0)
   * Added Combining Grave Accent (for Bulgarian and Macedonian) (v1.1)
