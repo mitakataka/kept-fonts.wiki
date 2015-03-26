@@ -5,7 +5,7 @@ Welcome to the kept-fonts wiki!
 
 #kept-honts
 
-KePT Sans and KePT Serif are balkan extension of PT Sans and PT Serif fonts, licensed under the [SIL Open Font License 1.1](http://scripts.sil.org/cms/scripts/page.php?item_id=OFL).<img src='https://raw.githubusercontent.com/mitakataka/kept-fonts/master/KePTfonts.png' style='float: right;'>
+KePT Sans and KePT Serif are balkan extension of PT Sans and PT Serif fonts, licensed under the [SIL Open Font License 1.1](http://scripts.sil.org/cms/scripts/page.php?item_id=OFL).<img style='float: right;' src='https://raw.githubusercontent.com/mitakataka/kept-fonts/master/KePTfonts.png'>
 
 You can think of "KePT" as a recursive acronym for "KePT is an Extended Public Type" ;)
 
